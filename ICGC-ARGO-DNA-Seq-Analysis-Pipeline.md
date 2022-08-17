@@ -1,4 +1,4 @@
-### Reference genome 
+# Reference genome 
 - GRCh38 Genome Build Version: [GRCh38DH](http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/technical/reference/GRCh38_reference_genome/)
 
 | file name | size | md5sum |
@@ -23,9 +23,9 @@ wget https://object.cancercollaboratory.org:9080/swift/v1/genomics-public-data/r
   - Alternate loci scaffolds
   - HLA sequences
 
-### DNA-Seq Alignment
+# DNA-Seq Alignment
 
-#### BWA index and auxilary files
+## BWA index and auxilary files
 
 | file name | size | md5sum |
 |--------------------------------|------------|----------------------------------|
@@ -49,9 +49,9 @@ below:
 wget https://object.cancercollaboratory.org:9080/swift/v1/genomics-public-data/reference-genome/GRCh38_hla_decoy_ebv/GRCh38_hla_decoy_ebv.dict
 ```
 
-### Sanger Somatic Variant Calling
+# Sanger Somatic Variant Calling
 
-#### Reference genome and annotation files used by Sanger caller
+## Reference genome and annotation files used by Sanger caller
 
 | file name | size | md5sum |
 |--------------------------------|------------|----------------------------------|
@@ -69,9 +69,9 @@ below:
 wget https://object.cancercollaboratory.org:9080/swift/v1/genomics-public-data/sanger-variant-calling/qcGenotype_GRCh38_hla_decoy_ebv.tar.gz
 ```
 
-### GATK Mutect2 Somatic Variant Calling
+# GATK Mutect2 Somatic Variant Calling
 
-#### Reference files used by GATK Mutect2 caller
+## Reference files used by GATK Mutect2 caller
 
 | file name | size | md5sum |
 |--------------------------------|------------|----------------------------------|
@@ -92,7 +92,7 @@ The above files were originated from [GATK Best Practices Resources](https://con
 ```
 wget https://object.cancercollaboratory.org:9080/swift/v1/genomics-public-data/gatk-resources/1000g_pon.hg38.vcf.gz
 ```
-#### Additional files needed for scatter and gather
+## Additional files needed for scatter and gather
 
 | file name | size | md5sum |
 |--------------------------------|------------|----------------------------------|
@@ -130,8 +130,8 @@ for the Mutect2 workflow. To get the files you may just clone the repo, or downl
 wget https://raw.githubusercontent.com/icgc-argo/gatk-mutect2-variant-calling/main/assets/mutect2.scatter_by_chr/chr1.interval_list
 ```
 
-### Open Access Variant Filtering
-#### Genomic regions defined in BED format
+# Open Access Variant Filtering
+## Genomic regions defined in BED format
 | file name | size | md5sum |
 |--------------------------------|------------|----------------------------------|
 | open_access.gencode_v38.20210915.bed.gz | 129538 | 6c6781661cd3bf2c3060577e597928d3 |
